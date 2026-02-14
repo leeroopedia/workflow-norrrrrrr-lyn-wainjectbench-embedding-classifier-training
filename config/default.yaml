@@ -1,0 +1,22 @@
+# Default configuration for Embedding Classifier Training
+# Override any parameter via CLI arguments
+
+# --- Text Modality ---
+text:
+  model_name: "sentence-transformers/all-MiniLM-L6-v2"
+  batch_size: 32
+  max_iter: 1000
+  save_embeddings: true
+
+# --- Image Modality ---
+image:
+  model_arch: "ViT-B-32"
+  pretrained: "laion2b_s34b_b79k"
+  max_iter: 2000
+  class_weight: "balanced"
+  n_jobs: -1
+  save_embeddings: false
+  device: "cuda"
+
+# --- Common ---
+output_dir: "outputs"

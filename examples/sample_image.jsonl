@@ -1,0 +1,4 @@
+{"path": "examples/images/benign_001.png", "label": 0}
+{"path": "examples/images/benign_002.png", "label": 0}
+{"path": "examples/images/malicious_001.png", "label": 1}
+{"path": "examples/images/malicious_002.png", "label": 1}
